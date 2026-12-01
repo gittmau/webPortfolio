@@ -54,6 +54,6 @@ h1 em,h2 em{font-style:normal;color:var(--blue-soft);font-weight:700}
 @media(max-width:520px){
   .section{padding:85px 18px}.site-header{padding:0 18px}.hero h1{font-size:48px}.hero-text{font-size:15px}.hero-actions{flex-direction:column;align-items:flex-start}.hero-meta{flex-wrap:wrap;margin-top:35px}.hero-visual{height:330px}.code-card pre{font-size:10px}.floating-badge{right:-5px;bottom:20px}.about{grid-template-columns:1fr}.about-number{padding:0}.about-panel{grid-column:auto}.about-panel div{grid-template-columns:30px 1fr}.about-panel p{grid-column:2}.cta{padding-bottom:85px}.footer{padding-left:18px;padding-right:18px}
 
-  .titulo_principal{width: 80vw;}
+  .titulo_principal{width: 75vw;}
 
 }
