@@ -92,7 +92,7 @@ h1 em,h2 em{font-style:normal;color:var(--blue-soft);font-weight:700}
 .breadcrumbs a:hover{color:var(--blue)}
 .service-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .service-links a{border:1px solid var(--line);border-radius:100px;padding:10px 14px;font-size:12px}
-.service-links a:hover{border-color:var(--blue);color:var(--blue)}
+.service-links a:hover{border-color:#07111f;color:#07111f}
 
 
 @media(max-width:850px){
